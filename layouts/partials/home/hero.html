@@ -1,4 +1,4 @@
-{{ $profile := site.Data.profile }}
+{{ $profile := hugo.Data.profile }}
 <header class="hero section-block">
   {{ $profileImage := strings.TrimPrefix "/" $profile.profile_image }}
   <div class="hero-media">

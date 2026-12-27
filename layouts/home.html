@@ -15,7 +15,7 @@
       {{ $layout = lower $layout }}
 
       {{ $dataKey := lower $section }} 
-      {{ $data := index site.Data $dataKey }}
+      {{ $data := index hugo.Data $dataKey }}
 
       {{ if reflect.IsMap $data }}
          {{ if isset $data $dataKey }}
