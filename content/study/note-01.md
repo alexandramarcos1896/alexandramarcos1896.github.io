@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Understanding Eigenvalues"
 date: 2025-11-20
 summary: "A deep dive into eigenvalues and their applications."

@@ -1,13 +1,31 @@
 papers:
-  - title: "Mapping Illegal Economies: Forest Loss and Nighttime Lights as Proxies for Economic Activity in the Peruvian Amazon"
-    summary: "A geospatial panel model (2014–2024) using GEOBOSQUES forest data and VIIRS satellite night-light intensity across 15 Peruvian Amazon regions. Applied random-effects regression with clustered standard errors to estimate the relationship between formal economic activity and deforestation driven by illegal mining and narcotrafficking."
-    image: "/images/gis.png"
-    date: "2025-12-01"
+  - title: "Hypergraph Novelty Detection in Central Bank Communication"
+    summary: "Detecting what is new in central bank text by modeling documents as hypergraphs of co-occurring terms, extending my earlier work on Peru's central bank reports. Tests whether a novelty score shifts over time and during crisis periods, using Central Bank of Peru communication as the test case."
+    image: "/images/hypergraph-novelty.png"
+    date: "2026-11-30"
     links:
-      - label: "PDF"
-        url: "#"
-      - label: "Code"
-        url: "#"
+      - label: "Paper"
+        url: "/files/hypergraph-novelty-paper.pdf"
+      - label: "Slides"
+        url: "/files/hypergraph-novelty-slides.pdf"
+
+  - title: "The Cost of Being Definitive: Certainty and Central Bank Communication Shocks (in progress)"
+    summary: "Does the effect of a central bank's sentiment shock on financial, real and nominal variables depend on how certain the message is? A research proposal that uses a pre-trained LLM to score both tone and certainty, comparing Peru and Chile as small open economies."
+    image: "/images/central-bank-certainty.png"
+    date: "2026-12-11"
+    links:
+      - label: "Proposal"
+        url: "/files/central-bank-certainty-proposal.pdf"
+
+  - title: "Data and Democracy Lab: Electoral Systems Research"
+    summary: "Research assistant work, with guidance from the lab throughout, on how different voting systems perform for local councils. Includes the Santa Clara, CA study comparing single transferable vote (STV) and other systems, plus ballot-capping analysis and Los Angeles and California electoral studies."
+    image: "/images/santa-clara-districts.png"
+    date: "2026-04-01"
+    links:
+      - label: "Santa Clara report"
+        url: "/files/santa-clara-voting-systems-report.pdf"
+      - label: "Lab on GitHub"
+        url: "https://github.com/mggg"
 
   - title: "BreakingBureau: Analyzing Immigration News Coverage Against U.S. Labor and Financial Markets"
     summary: "An interactive NLP pipeline ingesting 526,264 immigration-related news articles (GDELT) and correlating tone and volume trends against BLS labor data and Yahoo Finance. Built spike detection, media source treemaps, and sentiment heatmaps."
@@ -17,8 +35,13 @@ papers:
       - label: "Code"
         url: "https://github.com/uchicago-2026-capp30122/project-breaking_bureau"
 
+  - title: "Mapping Illegal Economies: Forest Loss and Nighttime Lights as Proxies for Economic Activity in the Peruvian Amazon"
+    summary: "A geospatial panel model (2014–2024) using GEOBOSQUES forest data and VIIRS satellite night-light intensity across 15 Peruvian Amazon regions. Applied random-effects regression with clustered standard errors to estimate the relationship between formal economic activity and deforestation driven by illegal mining and narcotrafficking."
+    image: "/images/gis.png"
+    date: "2025-12-01"
+
   - title: "DSToolkit: An R Package for Credit Risk Modeling"
-    summary: "A fully documented R package implementing a production-grade credit risk pipeline including Weight of Evidence encoding, Information Value feature selection, Gini-based model evaluation, and robust discretization. Used across banking and government ML projects."
+    summary: "Co-developed with the DSToolkit team: a fully documented R package implementing a production-grade credit risk pipeline including Weight of Evidence encoding, Information Value feature selection, Gini-based model evaluation, and robust discretization. Used across banking and government ML projects."
     image: "/images/dstoolkit.png"
     date: "2023-01-01"
     links:
@@ -26,17 +49,9 @@ papers:
         url: "https://github.com/Mirkiux/DSToolkit"
 
   - title: "covidPeru: An R Library for COVID-19 Epidemiological Analysis in Peru"
-    summary: "Open-source R library developed with Prof. José Incio (University of Pittsburgh) that automatically downloads and processes 200K+ row government datasets daily. Estimates regional virus spread rates using a SIRD epidemiological model to inform resource allocation decisions."
+    summary: "Open-source R library co-developed with Prof. José Incio (University of Pittsburgh) that automatically downloads and processes 200K+ row government datasets daily. Estimates regional virus spread rates using a SIRD epidemiological model to inform resource allocation decisions."
     image: "/images/covidperu.png"
     date: "2020-10-01"
     links:
       - label: "Code"
         url: "https://github.com/jincio/covidPeru"
-
-  - title: "Textual Analysis of BCRP Inflation Reports"
-    summary: "Built a text corpus from 59 quarterly BCRP Inflation Reports (2002–2018) applying stop-word removal, TF-IDF weighting, and Structural Topic Modeling to identify 20 latent topics and visualize word frequency trends across economic cycles."
-    image: "/images/bcrp.png"
-    date: "2021-11-01"
-    links:
-      - label: "PDF"
-        url: "#"
