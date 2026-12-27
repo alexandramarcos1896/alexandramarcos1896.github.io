@@ -4,12 +4,20 @@ items:
     badges: ["Programming"]
 
   - date: "ML & Data Science"
-    detail: "scikit-learn, NLP, text embeddings, supervised classification"
+    detail: "scikit-learn, spaCy, KeyBERT, hypergraph models, text embeddings, supervised classification"
     badges: ["Machine Learning"]
 
   - date: "Methods"
     detail: "Causal inference, Panel econometrics, RCT design, Geospatial analysis"
     badges: ["Econometrics"]
+
+  - date: "Electoral Simulation"
+    detail: "GerryChain, VoteKit"
+    badges: ["Democracy"]
+
+  - date: "Developer Tools"
+    detail: "Git, Docker"
+    badges: ["Tools"]
 
   - date: "Visualization"
     detail: "ggplot2, Streamlit, Altair, R Markdown"

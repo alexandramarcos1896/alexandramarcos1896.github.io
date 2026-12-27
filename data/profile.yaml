@@ -1,20 +1,19 @@
 name: "Alexandra Marcos"
 title: "Computational Social Scientist & Economist"
 affiliation: "M.S. Candidate, Computational Analysis and Public Policy — University of Chicago"
+role: "Research Assistant, Data and Democracy Lab (Data Science Institute)"
 summary: >
-  I am passionate about building <mark>machine learning systems</mark> that improve 
-  the efficiency of public services. Trained as an economist at PUCP and now 
-  pursuing computational policy at <mark>UChicago Harris</mark>, I bring together 
-  economic theory and applied ML to tackle real institutional challenges — from 
-  building predictive models for Peru's General Auditor to forecasting public 
-  revenues for the Ministry of Economics and Finances. My work sits at the frontier 
-  where <mark>data science meets public policy</mark>, always oriented toward 
-  actionable, government-ready insight.
+  I build <mark>NLP and machine learning systems</mark> that read what institutions
+  say and measure how they listen. Trained as an economist at PUCP and now
+  at <mark>UChicago Harris</mark>, I started by text-mining central bank inflation
+  reports and have followed that thread ever since, from public-sector models for
+  Peru's General Auditor and Ministry of Economics and Finances to the
+  <mark>electoral systems and representation</mark> work I do today.
 profile_image: "images/profile.png"
 highlights:
-  - "Machine Learning for Public Policy"
-  - "Econometrics & Causal Inference"
-  - "Data Pipelines & Government Analytics"
+  - "NLP for Institutional Text"
+  - "Electoral Systems & Representation"
+  - "Causal Inference & RCTs"
 links:
   - label: "Github"
     url: "https://github.com/alexandramarcos1896"

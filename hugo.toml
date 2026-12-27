@@ -6,12 +6,12 @@ theme = 'celadon'
 enableRobotsTXT = true
 
 [params]
-  description = ' with modern algorithms.'
+  description = 'Applied NLP and machine learning for economic and policy text.'
   email = 'alexandramarcos1@uchicago.edu'
   location = 'Illinois, USA'
 
 [params.homepage]
-  sections = ["hero", "news", "research", "writing"]
+  sections = ["hero", "news", "research"]
 
   [params.homepage.about]
     enable = true
