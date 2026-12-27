@@ -1,6 +1,6 @@
 themesDir = "./themes/"
 baseURL = 'https://alexandramarcos1896.github.io/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'Alexandra Marcos'
 theme = 'celadon'
 enableRobotsTXT = true
@@ -64,6 +64,6 @@ enableRobotsTXT = true
 
 [[cascade]]
   layout = "single"      # 1. The Rule: Use single.html
-  [cascade._target]
+  [cascade.target]
     path = "/**"         # 2. The Scope: Inside any folder (** = "Recursive" - go as deep as you want)
     kind = "page"        # 3. The Filter: But ONLY for regular text files (not list nor home pages)
