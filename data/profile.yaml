@@ -3,21 +3,30 @@ title: "Computational Social Scientist & Economist"
 affiliation: "M.S. Candidate, Computational Analysis and Public Policy — University of Chicago"
 role: "Research Assistant, Data and Democracy Lab (Data Science Institute)"
 summary: >
+  "If I seem unduly clear to you, you must have misunderstood what I said." This Alan
+  Greenspan's statement give me the niche to study how instituions or agents use words,
+  and what happens when those words land.
+  
   I build <mark>NLP and machine learning systems</mark> that read what institutions
   say and measure how they listen. Trained as an economist at PUCP and now
   at <mark>UChicago Harris</mark>, I started by text-mining central bank inflation
   reports and have followed that thread ever since, from public-sector models for
-  Peru's General Auditor and Ministry of Economics and Finances to the
+  Peru's Office of the Comptroller General and Ministry of Economy and Finance to the
   <mark>electoral systems and representation</mark> work I do today.
+  Outside work, I have been baking for ten years, from simple desserts that
+  mostly failed to empanadas and puff pastry, and I love to lift weights and
+  boxing.
 profile_image: "images/profile.png"
 highlights:
   - "NLP for Institutional Text"
   - "Electoral Systems & Representation"
-  - "Causal Inference & RCTs"
+  - "Causal Inference"
 links:
   - label: "Github"
     url: "https://github.com/alexandramarcos1896"
   - label: "Linkedin"
     url: "https://www.linkedin.com/in/alexandra-carolina-marcos/"
+  - label: "CV"
+    url: "/files/alexandra-marcos-cv.pdf"
   - label: "Email"
     url: "mailto:alexandramarcos1@uchicago.edu"
